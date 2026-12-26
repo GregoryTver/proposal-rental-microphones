@@ -1,0 +1,10 @@
+# Запуск:  docker compose up -d --build
+# Финальное КП: http://localhost:8101 · Черновик: http://localhost:8101/draft.html
+# Остановка: docker compose down
+services:
+  web:
+    build: .
+    container_name: proposal-rental-microphones
+    ports:
+      - "8101:80"
+    restart: unless-stopped
