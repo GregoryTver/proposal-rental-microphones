@@ -48,7 +48,7 @@
 docker compose up -d --build
 ```
 
-- Финальное КП: <http://localhost:8101>
+- КП для клиента: <http://localhost:8101>
 - Черновик с предположениями: <http://localhost:8101/draft.html>
 
 Остановить:
